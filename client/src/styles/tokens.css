@@ -1,0 +1,37 @@
+:root {
+  /* Brand Palette */
+  --berry: #5b1233;
+  --berry-deep: #3d0a21;
+  --berry-soft: #7b214a;
+  --rose: #e8a5b3;
+  --rose-light: #f6d8df;
+  --gold: #c9a15b;
+  --gold-soft: #e6cf9f;
+  --blush: #fdf6f8;
+  --blush-card: #fffafc;
+  --blush-tinted: #f8ebef;
+
+  /* Neutrals */
+  --ink: #2c101d;
+  --ink-muted: #694957;
+  --border-subtle: rgba(91, 18, 51, 0.12);
+  --border-gold: rgba(201, 161, 91, 0.42);
+  --whatsapp-green: #25d366;
+  --whatsapp-green-dark: #199e4b;
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Elevation & Shape */
+  --shadow-soft: 0 12px 34px rgba(91, 18, 51, 0.08);
+  --shadow-card: 0 18px 45px rgba(91, 18, 51, 0.1);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --container-max: 1180px;
+}

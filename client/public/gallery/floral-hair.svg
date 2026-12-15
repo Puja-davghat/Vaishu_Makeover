@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" role="img" aria-label="Mogra Gajra and Passa Bun hairstyling artwork">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9e6ec"/>
+      <stop offset="100%" stop-color="#e8a5b3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="540" fill="url(#bg4)"/>
+  <rect x="22" y="22" width="356" height="496" rx="178" fill="none" stroke="#5b1233" stroke-width="1.2" stroke-opacity="0.45"/>
+  <!-- Sculpted Head & Chignon -->
+  <path d="M115 470 C125 360 155 340 200 340 C245 340 275 360 285 470 Z" fill="#5b1233"/>
+  <ellipse cx="200" cy="215" rx="68" ry="82" fill="#2a0917"/>
+  <!-- Low Chignon Bun -->
+  <circle cx="200" cy="295" r="54" fill="#1b050e"/>
+  <path d="M160 285 Q200 255 240 285" fill="none" stroke="#4a1930" stroke-width="2.5"/>
+  <!-- Fresh Mogra Gajra Garland -->
+  <g fill="#fffdf9" stroke="#e4d6c4" stroke-width="1">
+    <circle cx="144" cy="272" r="11"/><circle cx="152" cy="296" r="11"/><circle cx="166" cy="318" r="11"/>
+    <circle cx="188" cy="332" r="11"/><circle cx="212" cy="332" r="11"/><circle cx="234" cy="318" r="11"/>
+    <circle cx="248" cy="296" r="11"/><circle cx="256" cy="272" r="11"/>
+  </g>
+  <!-- Gold Hair Brooch -->
+  <circle cx="200" cy="240" r="10" fill="#c9a15b"/>
+  <circle cx="182" cy="246" r="5" fill="#c9a15b"/>
+  <circle cx="218" cy="246" r="5" fill="#c9a15b"/>
+  <path d="M200 240 L200 264" stroke="#c9a15b" stroke-width="2"/>
+  <text x="200" y="430" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#fdf6f8">Mogra Bridal Bun</text>
+</svg>

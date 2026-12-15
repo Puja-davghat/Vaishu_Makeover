@@ -1,0 +1,9 @@
+Design a luxury, mobile-first portfolio website for "Vaishnavi Makeover Artist"
+ (Maharashtra, India): professional makeup artist, mehndi artist, saree drapist, 
+ beautician and hairdresser. Palette: deep berry #5b1233, rose #e8a5b3, gold #c9a15b, soft blush background. Fonts: Cormorant Garamond for headings, Jost for body. Hero: huge italic "Vaishnavi" with "Makeover Artist" below, floating blurred colour blobs, and
+  buttons "Book on WhatsApp" and "See Instagram". Sections: Services (5 cards), Gallery (category filters, masonry grid, lightbox), Client reviews (star ratings plus a submit form), Booking form (name, phone, service, date, message). Footer with phone +91 87672 38546 and Instagram 
+  @vaishnaviwalse_makeover. Floating call button fixed on the left edge
+   and a green WhatsApp button fixed on the right edge. 
+   Links: WhatsApp https://wa.me/message/HL4C7WJXJHOIN1,
+    Instagram https://www.instagram.com/vaishnaviwalse_makeover. 
+    Smooth, subtle animations, accessible, fast.

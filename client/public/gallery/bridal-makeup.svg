@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-label="Royal Maharashtrian Bride makeup artwork">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b1233"/>
+      <stop offset="55%" stop-color="#87244f"/>
+      <stop offset="100%" stop-color="#e8a5b3"/>
+    </linearGradient>
+    <radialGradient id="aura1" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#f8d8df" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#5b1233" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg1)"/>
+  <circle cx="200" cy="230" r="175" fill="url(#aura1)"/>
+  <rect x="20" y="20" width="360" height="520" rx="180" fill="none" stroke="#c9a15b" stroke-width="1.5" stroke-opacity="0.7"/>
+  <!-- Stylized Bridal Portrait -->
+  <path d="M120 490 C125 390 155 365 200 365 C245 365 275 390 280 490 Z" fill="#3a0820"/>
+  <path d="M148 395 Q200 445 252 395" fill="none" stroke="#c9a15b" stroke-width="3"/>
+  <circle cx="200" cy="415" r="7" fill="#c9a15b"/>
+  <!-- Neck & Face -->
+  <path d="M180 315 L180 370 Q200 385 220 370 L220 315 Z" fill="#f7d3c6"/>
+  <ellipse cx="200" cy="240" rx="68" ry="88" fill="#fbe0d4"/>
+  <!-- Hair & Mundavalya -->
+  <path d="M132 230 C130 140 165 118 200 118 C235 118 270 140 268 230 C252 178 228 164 200 164 C172 164 148 178 132 230 Z" fill="#220713"/>
+  <path d="M134 185 Q200 155 266 185" fill="none" stroke="#f8e9d2" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <circle cx="200" cy="170" r="8" fill="#c9a15b"/>
+  <!-- Chandrakor Bindi -->
+  <path d="M193 196 A8 8 0 0 0 207 196 A6 6 0 0 1 193 196 Z" fill="#5b1233"/>
+  <!-- Eyes & Winged Liner -->
+  <path d="M162 232 Q176 222 188 232" fill="none" stroke="#220713" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M212 232 Q224 222 238 232" fill="none" stroke="#220713" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="164" cy="256" r="14" fill="#e8a5b3" opacity="0.45"/>
+  <circle cx="236" cy="256" r="14" fill="#e8a5b3" opacity="0.45"/>
+  <!-- Berry Lips -->
+  <path d="M184 286 Q200 280 216 286 Q200 298 184 286 Z" fill="#7d1643"/>
+  <!-- Maharashtrian Nath -->
+  <circle cx="176" cy="272" r="15" fill="none" stroke="#c9a15b" stroke-width="2.4"/>
+  <circle cx="163" cy="278" r="3" fill="#fff7f9"/>
+  <circle cx="176" cy="287" r="3" fill="#e8a5b3"/>
+  <!-- Jhumkas -->
+  <path d="M126 260 L114 295 L138 295 Z" fill="#c9a15b"/>
+  <path d="M274 260 L262 295 L286 295 Z" fill="#c9a15b"/>
+  <text x="200" y="518" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#fdf6f8" letter-spacing="2">Bridal Signature</text>
+</svg>

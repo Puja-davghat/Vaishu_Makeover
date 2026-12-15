@@ -1,0 +1,18 @@
+{
+  "name": "vaishnavi-makeover-artist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Luxury mobile-first MERN portfolio website for Vaishnavi Makeover Artist (Maharashtra, India)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently -n API,WEB -c magenta,cyan \"npm run dev:server\" \"npm run dev:client\"",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
