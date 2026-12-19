@@ -1,4 +1,17 @@
-import { ArrowRight, Flower2, Heart, Layers, Scissors, Sparkles } from 'lucide-react';
+import {
+  ArrowRight,
+  Flower2,
+  Heart,
+  Images,
+  Layers,
+  MessageCircle,
+  Scissors,
+  Sparkles,
+} from 'lucide-react';
+import {
+  getGalleryCategoryForService,
+  getServicePriceWhatsAppUrl,
+} from '../data/fallbackData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
 const ICON_MAP = {
@@ -9,7 +22,11 @@ const ICON_MAP = {
   scissors: Scissors,
 };
 
-export default function ServicesSection({ services, onSelectService }) {
+export default function ServicesSection({
+  services,
+  onSelectService,
+  onOpenGalleryCategory,
+}) {
   const [sectionRef, isVisible] = useScrollReveal();
 
   return (
@@ -21,40 +38,68 @@ export default function ServicesSection({ services, onSelectService }) {
             Curated Bridal &amp; Beauty Services
           </h2>
           <p className="section-subtitle">
-            Every look is thoughtfully composed around your outfit, skin tone, and Maharashtrian
-            ceremonial traditions.
+            Tap any service card to explore its category gallery, or message Vaishnavi directly on
+            WhatsApp.
           </p>
         </div>
 
         <div className="services-grid">
           {services.map((service) => {
             const IconComponent = ICON_MAP[service.iconKey] || Sparkles;
+            const whatsappPriceUrl = getServicePriceWhatsAppUrl(service.title);
+            const galleryCategory = getGalleryCategoryForService(service);
+
             return (
               <article key={service.slug || service.title} className="service-card">
-                <div className="service-icon-wrap" aria-hidden="true">
-                  <IconComponent size={22} />
-                </div>
-
-                <h3 className="service-title">{service.title}</h3>
-                <p className="service-tagline">{service.tagline}</p>
-                <p className="service-desc">{service.description}</p>
-
-                {Array.isArray(service.highlights) && service.highlights.length > 0 && (
-                  <ul className="service-tags" aria-label={`${service.title} highlights`}>
-                    {service.highlights.map((tag) => (
-                      <li key={tag}>{tag}</li>
-                    ))}
-                  </ul>
-                )}
-
                 <button
                   type="button"
-                  className="service-cta"
-                  onClick={() => onSelectService(service.title)}
+                  className="service-card-trigger"
+                  onClick={() => onOpenGalleryCategory?.(galleryCategory)}
+                  aria-label={`Explore ${service.title} (${galleryCategory}) gallery`}
                 >
-                  <span>Reserve {service.title}</span>
-                  <ArrowRight size={16} aria-hidden="true" />
+                  <div className="service-icon-wrap" aria-hidden="true">
+                    <IconComponent size={22} />
+                  </div>
+
+                  <h3 className="service-title">{service.title}</h3>
+                  <p className="service-tagline">{service.tagline}</p>
+                  <p className="service-desc">{service.description}</p>
+
+                  {Array.isArray(service.highlights) && service.highlights.length > 0 && (
+                    <ul className="service-tags" aria-label={`${service.title} highlights`}>
+                      {service.highlights.map((tag) => (
+                        <li key={tag}>{tag}</li>
+                      ))}
+                    </ul>
+                  )}
+
+                  <span className="service-gallery-hint">
+                    <Images size={15} aria-hidden="true" />
+                    <span>Explore {galleryCategory} Gallery</span>
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </span>
                 </button>
+
+                <div className="service-actions">
+                  <a
+                    href={whatsappPriceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-whatsapp-sm"
+                  >
+                    <MessageCircle size={16} aria-hidden="true" />
+                    <span>Ask for price on WhatsApp</span>
+                  </a>
+
+                  <button
+                    type="button"
+                    className="service-cta"
+                    onClick={() => onSelectService(service.title)}
+                  >
+                    <span>Reserve {service.title}</span>
+                    <ArrowRight size={16} aria-hidden="true" />
+                  </button>
+                </div>
               </article>
             );
           })}

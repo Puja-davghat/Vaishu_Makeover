@@ -1,4 +1,4 @@
-import { Instagram, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Instagram, Lock, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BRAND_LINKS } from '../data/fallbackData';
 
 export default function Footer() {
@@ -8,17 +8,41 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <p className="footer-brand">Vaishnavi</p>
-            <p style={{ margin: '0.2rem 0 0.85rem', letterSpacing: '0.2em', fontSize: '0.78rem', textTransform: 'uppercase', color: '#e6cf9f' }}>
+            <p
+              style={{
+                margin: '0.2rem 0 0.85rem',
+                letterSpacing: '0.2em',
+                fontSize: '0.78rem',
+                textTransform: 'uppercase',
+                color: '#e6cf9f',
+              }}
+            >
               Makeover Artist
             </p>
-            <p style={{ margin: 0, maxWidth: '340px', fontSize: '0.92rem', opacity: 0.85 }}>
+            <p style={{ margin: '0 0 1.15rem', maxWidth: '340px', fontSize: '0.92rem', opacity: 0.85 }}>
               Luxury bridal makeup, heirloom mehndi, Maharashtrian saree draping, beauty rituals,
               and hairstyling across Maharashtra.
             </p>
+            <a
+              href={BRAND_LINKS.instagramHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline-gold footer-ig-btn"
+            >
+              <Instagram size={16} aria-hidden="true" />
+              <span>Follow on Instagram</span>
+            </a>
           </div>
 
           <div>
-            <h3 style={{ margin: '0 0 0.85rem', fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: '#fff' }}>
+            <h3
+              style={{
+                margin: '0 0 0.85rem',
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.35rem',
+                color: '#fff',
+              }}
+            >
               Direct Contact
             </h3>
             <div className="footer-links">
@@ -43,7 +67,14 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 style={{ margin: '0 0 0.85rem', fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: '#fff' }}>
+            <h3
+              style={{
+                margin: '0 0 0.85rem',
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.35rem',
+                color: '#fff',
+              }}
+            >
               Quick Links
             </h3>
             <div className="footer-links">
@@ -64,6 +95,10 @@ export default function Footer() {
               >
                 <MessageCircle size={16} aria-hidden="true" />
                 <span>Book on WhatsApp</span>
+              </a>
+              <a href="#admin" className="footer-link">
+                <Lock size={15} aria-hidden="true" />
+                <span>Artist Admin</span>
               </a>
             </div>
           </div>
